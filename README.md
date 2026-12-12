@@ -57,7 +57,7 @@ After installing, build your project once — the controls then appear automatic
 ### Option B — Clone from source
 
 ```bash
-git clone https://github.com/yourusername/monstermcGui.git
+git clone https://github.com/noradlb/MonsterMcGuiDll.git
 ```
 
 Then add `src/monstermcGui.vbproj` as a project reference inside your solution, or build it and reference the resulting `monstermcGui.dll` directly.
@@ -3762,8 +3762,15 @@ sideMenu.Theme = MTabPlusTheme.Sidebar
 
 ## Support
 
-Questions, bug reports, or license/activation requests: **[t.me/MONSTERMC](https://t.me/MONSTERMC)**
+Questions, bug reports, or license/activation requests — reach out through any of these:
+
+- GitHub: [github.com/noradlb](https://github.com/noradlb) — [MonsterMcGuiDll repository](https://github.com/noradlb/MonsterMcGuiDll)
+- Telegram (direct): [t.me/MONSTERMC](https://t.me/MONSTERMC)
+- Telegram (channel): [t.me/MONSTERMCSY2](https://t.me/MONSTERMCSY2)
+- Blog: [magholarabeee.blogspot.com](https://magholarabeee.blogspot.com/)
 
 ## License
 
 monstermcGui is **commercial, closed-source software**. See [`LICENSE.txt`](LICENSE.txt) for the full terms. The source in this repository is provided for reference/build purposes under your license agreement — redistribution, resale, or reverse engineering of the compiled library without written permission is not permitted.
+
+Copyright © MONSTERMC. All rights reserved.

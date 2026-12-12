@@ -1,0 +1,56 @@
+monstermcGui — End User License Agreement (EULA)
+==================================================
+
+Copyright (c) MONSTERMC. All rights reserved.
+GitHub:            https://github.com/noradlb/MonsterMcGuiDll
+Author profile:    https://github.com/noradlb
+Telegram (contact): https://t.me/MONSTERMC
+Telegram (channel): https://t.me/MONSTERMCSY2
+Blog:               https://magholarabeee.blogspot.com/
+
+This is a template license agreement. Review and adapt it (or have it reviewed
+by a lawyer) to match your actual sales terms before relying on it commercially.
+
+1. GRANT OF LICENSE
+   monstermcGui ("the Library") and all of its source code, compiled binaries
+   (DLL), and documentation are the exclusive property of MONSTERMC. Subject to
+   the terms below, MONSTERMC grants the purchaser a non-exclusive,
+   non-transferable license to use the Library within their own software
+   applications, in accordance with the activation/trial system built into the
+   Library (see the "Licensing model" section of README.md).
+
+2. TRIAL PERIOD
+   A free 7-day trial is provided for evaluation purposes in the Visual Studio
+   designer only. Applications built and already containing the Library's
+   controls continue to function after the trial period ends, with or without
+   an activation code — the trial only restricts adding new controls to forms
+   inside the designer after it expires.
+
+3. RESTRICTIONS
+   You may NOT, without prior written permission from MONSTERMC:
+   - Redistribute, resell, sublicense, rent, or lease the Library (source or
+     compiled) as a standalone product or as part of a competing control
+     library.
+   - Reverse engineer, decompile, or disassemble the compiled Library, except
+     to the extent such activity is expressly permitted by applicable law.
+   - Remove or alter any copyright, trademark, or proprietary notice contained
+     in the Library.
+
+4. OWNERSHIP
+   The Library is licensed, not sold. MONSTERMC retains all right, title, and
+   interest in and to the Library, including all intellectual property rights.
+
+5. DISCLAIMER OF WARRANTY
+   The Library is provided "AS IS", without warranty of any kind, express or
+   implied, including but not limited to the warranties of merchantability,
+   fitness for a particular purpose, and non-infringement.
+
+6. LIMITATION OF LIABILITY
+   In no event shall MONSTERMC be liable for any claim, damages, or other
+   liability arising from, out of, or in connection with the Library or the
+   use or other dealings in the Library.
+
+7. CONTACT
+   For licensing questions, activation codes, or support:
+   - Telegram: https://t.me/MONSTERMC
+   - GitHub:   https://github.com/noradlb/MonsterMcGuiDll
