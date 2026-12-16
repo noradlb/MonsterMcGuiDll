@@ -20,6 +20,7 @@ The library currently ships **120+ controls and components**, covering buttons, 
 - [Architecture](#architecture)
 - [Licensing model](#licensing-model)
 - [Localization / translation system](#localization--translation-system)
+- [Live design showcase](#live-design-showcase)
 - [Controls reference](#controls-reference)
 - [Support](#support)
 - [License](#license)
@@ -204,6 +205,38 @@ Each language can independently be marked right-to-left (`MLanguageDefinition.Is
 
 See the [`MLanguageManager`](#mlanguagemanager) and [`MLanguageSwitcher`](#mlanguageswitcher) entries in the controls reference below for the full property list.
 
+## Live design showcase
+
+The best way to see what monstermcGui actually looks like in a real application is the included demo solution, **[`monstermcGui Test Desgin Libary`](./monstermcGui%20Test%20Desgin%20Libary)**, shipped right in this repository alongside the library source. It's a single Visual Studio solution containing ~20 complete, realistic forms, each built entirely with monstermcGui controls to show off a different style and use case — dashboards, chat UIs, admin tools, a POS screen, a sign-in screen, and more.
+
+| Form | What it demonstrates |
+|---|---|
+| `FormAuroraSignIn` | A modern animated sign-in / login screen |
+| `FormChatMessenger` / `FormPulseChat` | Chat/messenger-style UIs (message bubbles, avatars, input bar) |
+| `FormCleanPulse` | A clean, minimal dashboard layout |
+| `FormLinkForge` | A tools/utility-style layout with linked actions |
+| `FormLuminaWalls` | Gradient panels, glow and background-effect components in action |
+| `FormNetTools` | A network/diagnostics utility layout |
+| `FormNovaBrowser` | A browser-style shell UI (address bar, nav buttons, content area) |
+| `FormNovaDashboard` / `FormSysDashboard` / `AccountingDashboardForm` | Data-heavy dashboards (charts, grids, KPI cards) |
+| `FormPrismShowcase` | A general component gallery/showcase layout |
+| `FormProjectHub` | A project/task hub-style layout |
+| `FormRemoteAdminTool` / `FormRemoteTool` | Admin/remote-management tool UIs |
+| `FormSandwichPOS` | A point-of-sale (POS) screen example |
+| `FormSunsetStudio` | A themed creative/studio-style layout |
+| `FormTaskManager` | A task/to-do management UI |
+| `FormTopRanking` | A leaderboard/ranking-style layout |
+| `Forms Viewer` | A simple launcher to browse between all of the demo forms above |
+
+Screenshots of these forms are also available in the [`FormsImage`](./FormsImage) folder of this repository.
+
+**To run the showcase yourself:**
+
+```bash
+git clone https://github.com/noradlb/MonsterMcGuiDll.git
+```
+
+Then open `monstermcGui Test Desgin Libary.sln` in Visual Studio, build, and run — start from `Forms Viewer` to jump between every demo form, or open any individual form listed above directly from Solution Explorer.
 
 ## Controls reference
 
