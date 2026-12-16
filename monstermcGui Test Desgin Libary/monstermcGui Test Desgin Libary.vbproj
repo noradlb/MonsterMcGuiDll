@@ -82,12 +82,6 @@
     <Compile Include="AccountingDashboardForm.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.vb">
-      <DependentUpon>Form1.vb</DependentUpon>
-    </Compile>
-    <Compile Include="Form1.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="FormAuroraSignIn.Designer.vb">
       <DependentUpon>FormAuroraSignIn.vb</DependentUpon>
     </Compile>
@@ -220,8 +214,59 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="FormAuroraSignIn.resx">
+      <DependentUpon>FormAuroraSignIn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormChatMessenger.resx">
+      <DependentUpon>FormChatMessenger.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCleanPulse.resx">
+      <DependentUpon>FormCleanPulse.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormLinkForge.resx">
       <DependentUpon>FormLinkForge.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLuminaWalls.resx">
+      <DependentUpon>FormLuminaWalls.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNetTools.resx">
+      <DependentUpon>FormNetTools.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNovaBrowser.resx">
+      <DependentUpon>FormNovaBrowser.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNovaDashboard.resx">
+      <DependentUpon>FormNovaDashboard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPrismShowcase.resx">
+      <DependentUpon>FormPrismShowcase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProjectHub.resx">
+      <DependentUpon>FormProjectHub.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPulseChat.resx">
+      <DependentUpon>FormPulseChat.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRemoteAdminTool.resx">
+      <DependentUpon>FormRemoteAdminTool.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRemoteTool.resx">
+      <DependentUpon>FormRemoteTool.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms Viewer.resx">
+      <DependentUpon>Forms Viewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSandwichPOS.resx">
+      <DependentUpon>FormSandwichPOS.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSunsetStudio.resx">
+      <DependentUpon>FormSunsetStudio.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTaskManager.resx">
+      <DependentUpon>FormTaskManager.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTopRanking.resx">
+      <DependentUpon>FormTopRanking.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>

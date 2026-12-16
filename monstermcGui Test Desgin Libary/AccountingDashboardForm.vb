@@ -39,6 +39,8 @@ Public Class AccountingDashboardForm
         langManager.Languages.Add("en", "English", False)
         langManager.Languages.Add("ar", "العربية", True)
         switcher.LanguageManager = langManager
+
+        MGui.EnableHighDpi()
     End Sub
 
     Private Sub SetupGrid(grid As MDataGridView)

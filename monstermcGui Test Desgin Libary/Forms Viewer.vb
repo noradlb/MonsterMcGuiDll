@@ -1,4 +1,6 @@
-﻿Public Class Forms_Viewer
+﻿Imports monstermcGuiDll
+
+Public Class Forms_Viewer
     Private Sub ButtonFormTopRanking_Click(sender As Object, e As EventArgs) Handles ButtonFormTopRanking.Click
         FormTopRanking.Show()
     End Sub
@@ -77,5 +79,9 @@
 
     Private Sub ButtonFormProjectHub_Click(sender As Object, e As EventArgs) Handles ButtonFormProjectHub.Click
         FormProjectHub.Show()
+    End Sub
+
+    Private Sub Forms_Viewer_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        MGui.EnableHighDpi()
     End Sub
 End Class

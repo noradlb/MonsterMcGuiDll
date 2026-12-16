@@ -22,12 +22,12 @@ Partial Class FormLinkForge
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.components = New System.ComponentModel.Container()
-        Dim MComboItem10 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
-        Dim MComboItem11 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
-        Dim MComboItem12 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
         Dim MComboItem7 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
         Dim MComboItem8 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
         Dim MComboItem9 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
+        Dim MComboItem10 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
+        Dim MComboItem11 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
+        Dim MComboItem12 As monstermcGuiDll.MComboItem = New monstermcGuiDll.MComboItem()
         Me.bg = New monstermcGuiDll.MGradientPanel()
         Me.header = New monstermcGuiDll.MPanel()
         Me.avBrand = New monstermcGuiDll.MCircleButton()
@@ -99,7 +99,7 @@ Partial Class FormLinkForge
         Me.bg.GradientAngle = 135.0!
         Me.bg.Location = New System.Drawing.Point(0, 0)
         Me.bg.Name = "bg"
-        Me.bg.Padding = New System.Windows.Forms.Padding(5, 5, 5, 5)
+        Me.bg.Padding = New System.Windows.Forms.Padding(5)
         Me.bg.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(52, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.bg.Size = New System.Drawing.Size(771, 607)
         Me.bg.SpotlightColor = System.Drawing.Color.FromArgb(CType(CType(90, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
@@ -127,7 +127,7 @@ Partial Class FormLinkForge
         Me.header.HoverFillColor = System.Drawing.Color.Empty
         Me.header.Location = New System.Drawing.Point(0, 0)
         Me.header.Name = "header"
-        Me.header.Padding = New System.Windows.Forms.Padding(5, 5, 5, 5)
+        Me.header.Padding = New System.Windows.Forms.Padding(5)
         Me.header.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(46, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.header.ShowShadow = True
         Me.header.Size = New System.Drawing.Size(771, 49)
@@ -248,16 +248,16 @@ Partial Class FormLinkForge
         Me.cmbLang.ForeColor = System.Drawing.Color.White
         Me.cmbLang.HoverBorderColor = System.Drawing.Color.FromArgb(CType(CType(150, Byte), Integer), CType(CType(165, Byte), Integer), CType(CType(195, Byte), Integer))
         Me.cmbLang.ItemHoverColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(46, Byte), Integer), CType(CType(82, Byte), Integer))
-        MComboItem10.Accent = System.Drawing.Color.Empty
-        MComboItem10.Image = Nothing
-        MComboItem10.Text = "English"
-        MComboItem11.Accent = System.Drawing.Color.Empty
-        MComboItem11.Image = Nothing
-        MComboItem11.Text = "Arabic"
-        MComboItem12.Accent = System.Drawing.Color.Empty
-        MComboItem12.Image = Nothing
-        MComboItem12.Text = "Korean"
-        Me.cmbLang.Items.AddRange(New monstermcGuiDll.MComboItem() {MComboItem10, MComboItem11, MComboItem12})
+        MComboItem7.Accent = System.Drawing.Color.Empty
+        MComboItem7.Image = Nothing
+        MComboItem7.Text = "English"
+        MComboItem8.Accent = System.Drawing.Color.Empty
+        MComboItem8.Image = Nothing
+        MComboItem8.Text = "Arabic"
+        MComboItem9.Accent = System.Drawing.Color.Empty
+        MComboItem9.Image = Nothing
+        MComboItem9.Text = "Korean"
+        Me.cmbLang.Items.AddRange(New monstermcGuiDll.MComboItem() {MComboItem7, MComboItem8, MComboItem9})
         Me.cmbLang.ItemSelectedColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(60, Byte), Integer), CType(CType(130, Byte), Integer))
         Me.cmbLang.ItemTextColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(252, Byte), Integer))
         Me.cmbLang.Location = New System.Drawing.Point(454, 7)
@@ -312,7 +312,7 @@ Partial Class FormLinkForge
         Me.ctlBox.OutlineColor = System.Drawing.Color.FromArgb(CType(CType(196, Byte), Integer), CType(CType(202, Byte), Integer), CType(CType(214, Byte), Integer))
         Me.ctlBox.PressedColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer), CType(CType(0, Byte), Integer))
         Me.ctlBox.ShowMaximize = False
-        Me.ctlBox.Size = New System.Drawing.Size(45, 35)
+        Me.ctlBox.Size = New System.Drawing.Size(52, 35)
         Me.ctlBox.TabIndex = 5
         Me.ctlBox.ToolTipStyle.BackColor = System.Drawing.Color.FromArgb(CType(CType(34, Byte), Integer), CType(CType(36, Byte), Integer), CType(CType(44, Byte), Integer))
         Me.ctlBox.ToolTipStyle.BorderColor = System.Drawing.Color.FromArgb(CType(CType(70, Byte), Integer), CType(CType(74, Byte), Integer), CType(CType(86, Byte), Integer))
@@ -337,7 +337,7 @@ Partial Class FormLinkForge
         Me.pnlRoot.HeaderTextColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(46, Byte), Integer), CType(CType(60, Byte), Integer))
         Me.pnlRoot.Location = New System.Drawing.Point(0, 49)
         Me.pnlRoot.Name = "pnlRoot"
-        Me.pnlRoot.Padding = New System.Windows.Forms.Padding(7, 7, 7, 7)
+        Me.pnlRoot.Padding = New System.Windows.Forms.Padding(7)
         Me.pnlRoot.PatternColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(130, Byte), Integer), CType(CType(160, Byte), Integer))
         Me.pnlRoot.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(46, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.pnlRoot.Size = New System.Drawing.Size(771, 558)
@@ -367,7 +367,7 @@ Partial Class FormLinkForge
         Me.cardSrc.HoverFillColor = System.Drawing.Color.Empty
         Me.cardSrc.Location = New System.Drawing.Point(14, 10)
         Me.cardSrc.Name = "cardSrc"
-        Me.cardSrc.Padding = New System.Windows.Forms.Padding(5, 5, 5, 5)
+        Me.cardSrc.Padding = New System.Windows.Forms.Padding(5)
         Me.cardSrc.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(52, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.cardSrc.Size = New System.Drawing.Size(470, 350)
         Me.cardSrc.TabIndex = 0
@@ -652,19 +652,19 @@ Partial Class FormLinkForge
         Me.cmbLinks.ForeColor = System.Drawing.Color.White
         Me.cmbLinks.HoverBorderColor = System.Drawing.Color.FromArgb(CType(CType(150, Byte), Integer), CType(CType(165, Byte), Integer), CType(CType(195, Byte), Integer))
         Me.cmbLinks.ItemHoverColor = System.Drawing.Color.FromArgb(CType(CType(40, Byte), Integer), CType(CType(46, Byte), Integer), CType(CType(82, Byte), Integer))
-        MComboItem7.Accent = System.Drawing.Color.Empty
-        MComboItem7.Description = "the.earth.li"
-        MComboItem7.Image = Nothing
-        MComboItem7.Text = "putty.exe"
-        MComboItem8.Accent = System.Drawing.Color.Empty
-        MComboItem8.Description = "7-zip.org"
-        MComboItem8.Image = Nothing
-        MComboItem8.Text = "7zip.exe"
-        MComboItem9.Accent = System.Drawing.Color.Empty
-        MComboItem9.Description = "videolan.org"
-        MComboItem9.Image = Nothing
-        MComboItem9.Text = "vlc.exe"
-        Me.cmbLinks.Items.AddRange(New monstermcGuiDll.MComboItem() {MComboItem7, MComboItem8, MComboItem9})
+        MComboItem10.Accent = System.Drawing.Color.Empty
+        MComboItem10.Description = "the.earth.li"
+        MComboItem10.Image = Nothing
+        MComboItem10.Text = "putty.exe"
+        MComboItem11.Accent = System.Drawing.Color.Empty
+        MComboItem11.Description = "7-zip.org"
+        MComboItem11.Image = Nothing
+        MComboItem11.Text = "7zip.exe"
+        MComboItem12.Accent = System.Drawing.Color.Empty
+        MComboItem12.Description = "videolan.org"
+        MComboItem12.Image = Nothing
+        MComboItem12.Text = "vlc.exe"
+        Me.cmbLinks.Items.AddRange(New monstermcGuiDll.MComboItem() {MComboItem10, MComboItem11, MComboItem12})
         Me.cmbLinks.ItemSelectedColor = System.Drawing.Color.FromArgb(CType(CType(60, Byte), Integer), CType(CType(60, Byte), Integer), CType(CType(130, Byte), Integer))
         Me.cmbLinks.ItemTextColor = System.Drawing.Color.FromArgb(CType(CType(238, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(252, Byte), Integer))
         Me.cmbLinks.Location = New System.Drawing.Point(19, 227)
@@ -892,7 +892,7 @@ Partial Class FormLinkForge
         Me.cardOpt.HoverFillColor = System.Drawing.Color.Empty
         Me.cardOpt.Location = New System.Drawing.Point(497, 198)
         Me.cardOpt.Name = "cardOpt"
-        Me.cardOpt.Padding = New System.Windows.Forms.Padding(5, 5, 5, 5)
+        Me.cardOpt.Padding = New System.Windows.Forms.Padding(5)
         Me.cardOpt.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(52, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.cardOpt.Size = New System.Drawing.Size(261, 163)
         Me.cardOpt.TabIndex = 2
@@ -1093,7 +1093,7 @@ Partial Class FormLinkForge
         Me.cardGo.HoverFillColor = System.Drawing.Color.Empty
         Me.cardGo.Location = New System.Drawing.Point(14, 374)
         Me.cardGo.Name = "cardGo"
-        Me.cardGo.Padding = New System.Windows.Forms.Padding(5, 5, 5, 5)
+        Me.cardGo.Padding = New System.Windows.Forms.Padding(5)
         Me.cardGo.ShadowColor = System.Drawing.Color.FromArgb(CType(CType(52, Byte), Integer), CType(CType(30, Byte), Integer), CType(CType(40, Byte), Integer), CType(CType(80, Byte), Integer))
         Me.cardGo.Size = New System.Drawing.Size(744, 173)
         Me.cardGo.TabIndex = 3
