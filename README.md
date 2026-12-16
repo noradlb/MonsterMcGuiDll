@@ -3,6 +3,8 @@
 [![NuGet](https://img.shields.io/nuget/v/monstermcGui.svg)](https://www.nuget.org/packages/monstermcGui/)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/monstermcGui.svg)](https://www.nuget.org/packages/monstermcGui/)
 
+![monstermcGui welcome / activation screen](./FormsImage/Weclome.png)
+
 **monstermcGui** is a commercial, hand-built control library for **VB.NET WinForms** applications targeting **.NET Framework 3.5 and newer**. Every control is written from scratch (no third-party UI toolkit underneath), follows a single consistent architecture, and is designed to drop straight into the Visual Studio WinForms designer — drag it from the Toolbox, set its properties in the Properties window, and it just works.
 
 The library currently ships **120+ controls and components**, covering buttons, inputs, containers, data display, dialogs, window chrome/effects, animation helpers, and a full runtime localization/translation system.
